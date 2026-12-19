@@ -33,8 +33,7 @@
 $ cat about.txt
 ```
 
-Hi, I'm **Dhinesh Raj M** — an **AI-Integrated Full-Stack Developer** based in Thanjavur, India.
-I build end-to-end web applications powered by machine learning, computer vision, and speech AI.
+My name is **Dhinesh Raj M**, and I am from Thanjavur, Tamil Nadu. I am currently pursuing my final year of B.Tech in Computer Science and Engineering at SRM Institute of Science and Technology, with a CGPA of 8.48. I am passionate about AI, Machine Learning, and Full Stack Development, with skills in Python, Java, SQL, and React. I completed my internship at Inforios Software Technologies, gaining hands-on experience in REST APIs and database management. My key projects include an Explainable AI-based Chest X-Ray Detection System and Carnisight 2.0, an AI-based food freshness evaluation system. I am a quick learner, a team player, and eager to apply my technical skills in a professional environment.
 
 - Currently building **[CustomerPulse AI](https://github.com/DhineshRaj1607/CustomerPulse-AI)** and explainable AI tools like **[ClariXNet](https://github.com/DhineshRaj1607/ClariXNet-Deep-Learning-and-Grad-CAM-Based-Explainable-Chest-Radiograph-Analysis)**
 - Exploring **Real-Time Speech AI & ASR** with **[SpeakSafe](https://github.com/DhineshRaj1607/Real-Time-Distress-Signal-Detection-for-Calls)**
