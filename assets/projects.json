@@ -1,0 +1,22 @@
+{
+  "projects": [
+    {
+      "repo": "CustomerPulse-AI",
+      "slug": "CustomerPulse-AI",
+      "title": "CustomerPulse AI",
+      "description": "Full-stack CRM dashboard with customer segmentation, targeted email campaigns, and real-time analytics. Built with React, TypeScript, Node.js, Prisma, and PostgreSQL."
+    },
+    {
+      "repo": "ClariXNet-Deep-Learning-and-Grad-CAM-Based-Explainable-Chest-Radiograph-Analysis",
+      "slug": "ClariXNet",
+      "title": "ClariXNet",
+      "description": "Explainable chest radiograph analysis using deep learning, Grad-CAM, and LIME heatmaps. Full-stack Flask + TensorFlow + OpenCV app deployed with Docker and Nginx."
+    },
+    {
+      "repo": "Real-Time-Distress-Signal-Detection-for-Calls",
+      "slug": "SpeakSafe",
+      "title": "SpeakSafe",
+      "description": "Local speech-to-text distress phrase detection prototype with timestamped alerting and transcript export. Built with Python, Streamlit, and Faster-Whisper."
+    }
+  ]
+}

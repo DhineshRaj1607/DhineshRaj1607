@@ -1,0 +1,13 @@
+{
+  "title": "Skill Radar",
+  "axes": [
+    { "label": "Python", "value": 92 },
+    { "label": "Full-Stack", "value": 90 },
+    { "label": "AI / DL", "value": 88 },
+    { "label": "TS / JS", "value": 88 },
+    { "label": "DB & APIs", "value": 85 },
+    { "label": "CV & ASR", "value": 84 },
+    { "label": "Java", "value": 82 },
+    { "label": "DevOps", "value": 80 }
+  ]
+}
